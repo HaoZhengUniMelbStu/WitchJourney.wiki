@@ -1,8 +1,8 @@
 # 魔女之旅 Wiki
 
-![魔女之旅 主菜单](https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/main_menu.gif)
+<p align="center"><img src="https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/main_menu.gif" width="800" alt="魔女之旅 主菜单"></p>
 
-![魔女之旅 游玩画面](https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/gameplay.png)
+<p align="center"><img src="https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/gameplay.png" width="800" alt="魔女之旅 游玩画面"></p>
 
 欢迎来到《魔女之旅》的 Wiki。这里是游戏规则、编辑器用法和设计思路的完整说明。
 
