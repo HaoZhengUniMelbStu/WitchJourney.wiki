@@ -2,6 +2,8 @@
 
 ![魔女之旅 主菜单](https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/main_menu.gif)
 
+![魔女之旅 游玩画面](https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/gameplay.png)
+
 欢迎来到《魔女之旅》的 Wiki。这里是游戏规则、编辑器用法和设计思路的完整说明。
 
 ## 从哪里开始读
