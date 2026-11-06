@@ -1,20 +1,20 @@
-# 魔女之旅 Wiki
+# The Witch's Journey Wiki
 
-<p align="center"><img src="https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/main_menu.gif" width="800" alt="魔女之旅 主菜单"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/main_menu.gif" width="800" alt="The Witch’s Journey main menu"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/gameplay.png" width="800" alt="魔女之旅 游玩画面"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/HaoZhengUniMelbStu/WitchJourney/main/Docs/Images/gameplay.png" width="800" alt="The Witch’s Journey gameplay"></p>
 
-欢迎来到《魔女之旅》的 Wiki。这里是游戏规则、编辑器用法和设计思路的完整说明。
+Welcome to The Witch's Journey Wiki. This is the complete guide to the rules, level editor, and design ideas behind the game.
 
-## 从哪里开始读
+## Where to start
 
-1. **[基础规则与操作](基础规则与操作)**：怎么出牌、怎么推箱子、怎么算通关
-2. **[技能牌与抽牌](技能牌与抽牌)**：J / Q / K 怎么拿到、有什么用、花多少步
-3. **[提示与评级](提示与评级)**：按 H 能看到什么，步数评级怎么算
-4. **[关卡编辑与造景](关卡编辑与造景)**：自己做一关，并保证它有解
-5. **[设计笔记](设计笔记)**：为什么是六边形，为什么是扑克牌
-6. **[常见问题](常见问题)**：卡住了先来这里
+1. **[Rules and Controls](Rules-and-Controls)**: play cards, push boxes, and complete levels.
+2. **[Skill Cards and Draws](Skill-Cards-and-Draws)**: earn and use J / Q / K cards, and understand their step costs.
+3. **[Hints and Ratings](Hints-and-Ratings)**: what H shows and how step-based ratings work.
+4. **[Level Editor and Scenery](Level-Editor-and-Scenery)**: make a level and ensure it is solvable.
+5. **[Design Notes](Design-Notes)**: why hexagons, and why playing cards?
+6. **[FAQ](FAQ)**: start here if you get stuck.
 
-## 一句话规则
+## The rule in one sentence
 
-> 走上一个地台，就要打出一张**花色相同**或**点数相同**的手牌。把所有箱子推到目标地台上就算通关。
+> To enter a tile, play a card that matches its **suit or rank**. Push every box onto a goal tile to finish the level.

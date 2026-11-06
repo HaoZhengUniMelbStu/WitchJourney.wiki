@@ -1,9 +1,9 @@
-**魔女之旅 Wiki**
+**The Witch's Journey Wiki**
 
-- [首页](Home)
-- [基础规则与操作](基础规则与操作)
-- [技能牌与抽牌](技能牌与抽牌)
-- [提示与评级](提示与评级)
-- [关卡编辑与造景](关卡编辑与造景)
-- [设计笔记](设计笔记)
-- [常见问题](常见问题)
+- [Home](Home)
+- [Rules and Controls](Rules-and-Controls)
+- [Skill Cards and Draws](Skill-Cards-and-Draws)
+- [Hints and Ratings](Hints-and-Ratings)
+- [Level Editor and Scenery](Level-Editor-and-Scenery)
+- [Design Notes](Design-Notes)
+- [FAQ](FAQ)
